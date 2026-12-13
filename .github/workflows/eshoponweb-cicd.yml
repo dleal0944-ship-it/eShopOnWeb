@@ -64,10 +64,8 @@ jobs:
           name: bicep-template
           path: bicep-template
 
-      - name: Azure Login
-        uses: azure/login@v2
-        with: 
-             creds:'{" C;ientId": "dd3f962e-10c2-4d36-821d-4f0aef44d762","clientSecret":"${{  secrets.AZURE_CLIENT_SECRET }}","subscriptionId":"da05cda9-5112-4b09-8b21-efba1bd10355","tenantId":"cb561bac-8eae-4e86-979a-765c514af3ae"}'
+        
+          creds: '{"clientId":"dd3f962e-10c2-4d36-821d-4f0aef44d762","clientSecret":"${{ secrets.AZURE_CLIENT_SECRET }}","subscriptionId":"da05cda9-5112-4b09-8b21-efba1bd10355","tenantId":"cb561bac-8eae-4e86-979a-765c514af3ae"}'
      
     
 
